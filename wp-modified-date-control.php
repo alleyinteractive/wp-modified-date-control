@@ -8,7 +8,7 @@
  * Author URI: https://github.com/alleyinteractive/wp-modified-date-control
  * Requires at least: 6.0
  * Requires PHP: 8.3
- * Tested up to: 7.1
+ * Tested up to: 7.2
  *
  * Text Domain: wp-modified-date-control
  *
